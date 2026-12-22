@@ -1,0 +1,19 @@
+{
+  "config": {
+    "error": {
+      "auth": "Benutzername oder Passwort ist falsch",
+      "connection_error": "Verbindung nicht möglich"
+    },
+    "flow_title": "Wiener Netze Smartmeter",
+    "step": {
+      "user": {
+        "title": "Anmeldung bei Wiener Netze Smartmeter",
+        "description": "Gib deine Zugangsdaten für Wiener Netze Smartmeter ein",
+        "data": {
+          "username": "Benutzername",
+          "password": "Passwort"
+        }
+      }
+    }
+  }
+}
